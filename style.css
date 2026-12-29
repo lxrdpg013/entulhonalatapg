@@ -124,40 +124,21 @@ nav a{font-size:1rem}
 .surge{animation:surge .7s cubic-bezier(.2,.8,.3,1) both}@keyframes surge{from{transform:translateY(36px);opacity:0}}
 @media(max-width:900px){.modos{grid-template-columns:1fr}nav{flex-wrap:nowrap}.galeria img{height:380px}}
 @media(min-width:901px) and (max-width:1100px){nav{gap:14px}nav a{font-size:.85rem}}
-.foto.casal{max-width:480px;height:auto}
+.foto.casal{max-width:360px;height:auto}
 @media(max-width:480px){.gira-txt{display:table}}
 
 .galeria{display:grid;grid-template-columns:minmax(0,0.593fr) minmax(0,0.855fr) minmax(0,1.099fr);gap:16px;overflow:visible;align-items:start}
 .galeria figure{margin:0}.galeria img{width:100%;height:auto;object-fit:contain}
 @media(max-width:700px){.galeria{grid-template-columns:minmax(0,0.593fr) minmax(0,0.855fr);gap:10px}.galeria figure:last-child{grid-column:1/-1}.galeria img{height:auto;border-radius:14px}.galeria figcaption{font-size:.78rem}}
 
-/* ===== tema: amarelo predominante + cinza escuro da marca ===== */
-:root{--marca:#FFCC29;--fundo:#373435;--cx:#2c2a2b;--linha:#57534f;--texto:#FEFEFE;--suave:#d3d0cd;--tinta:#373435}
-.hero,#sobre,#latoes,#passos,#duvidas{background:var(--marca);box-shadow:0 0 0 100vmax var(--marca);clip-path:inset(0 -100vmax);color:var(--tinta);--suave:#373435;--linha:rgba(55,52,53,.3)}
-.fita{background:var(--marca)}.fita>div{background:var(--tinta);color:var(--marca)}
-:is(.hero,#sobre,#latoes,#passos,#duvidas) .olho::before{background:var(--tinta)}
-:is(.hero,#sobre,#latoes,#passos,#duvidas) :is(h1,h2) em{background:var(--tinta);color:var(--marca);border-radius:10px;padding:.1em .22em .2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-:is(.hero,#sobre,#latoes,#passos,#duvidas) .btn{background:var(--tinta);color:var(--marca);border-color:var(--tinta)}
-:is(.hero,#sobre,#latoes,#passos,#duvidas) .btn span{background:var(--marca);color:var(--tinta)}
-:is(.hero,#sobre,#latoes,#passos,#duvidas) .btn.v{background:transparent;color:var(--tinta);border-color:var(--tinta)}
-:is(.hero,#sobre,#latoes,#passos,#duvidas) .btn.v span{background:var(--tinta);color:var(--marca)}
-:is(.hero,#sobre,#latoes,#passos,#duvidas) :focus-visible{outline-color:var(--tinta)}
-.hero h1{line-height:1.34}.hero h1 .gira-txt{line-height:.9;padding:.14em .22em .16em}:is(#sobre,#latoes,#passos,#duvidas) h2{line-height:1.3}
-.arco{background:var(--tinta)}
-.chip{background:#FEFEFE;border-color:#FEFEFE;color:#4B4B4D}.chip b{color:var(--tinta)}
-.status.on i{background:#1d7a42}.status i{background:#b3261e}
-.foto{border-color:var(--tinta)}
-.passos li>b{-webkit-text-stroke-color:var(--tinta)}
-.modos button{background:transparent;color:var(--tinta);border:2px solid var(--tinta)}.modos span{color:var(--tinta)}
-.modos [aria-selected=true]{background:var(--tinta);color:var(--marca);border-color:var(--tinta)}.modos [aria-selected=true] span{color:#FEFEFE}
-details{background:var(--tinta);border-color:var(--tinta);color:#FEFEFE}details p{color:#d3d0cd}
-.zap{background:var(--tinta);color:var(--marca);border:2px solid #FEFEFE}.zap span{background:var(--marca);color:var(--tinta)}
+:root{--marca:#FFCC29}
+.passos li>b{color:var(--marca)}
 .ficha{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.ficha>*{min-width:0}
-.ficha dl{margin:28px 0 0;border-top:2px solid var(--tinta)}
-.ficha dl>div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-block:14px;border-bottom:2px solid var(--tinta)}
-.ficha dt{font-weight:500}.ficha dd{margin:0;font-size:1.7rem;font-weight:700}
+.ficha dl{margin:28px 0 0;border-top:2px solid var(--marca)}
+.ficha dl>div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-block:14px;border-bottom:1px solid var(--linha)}
+.ficha dt{font-weight:500}.ficha dd{color:var(--marca);margin:0;font-size:1.7rem;font-weight:700}
 .ficha .t{margin-block:18px 26px;max-width:44ch}
-.planta{max-width:480px;justify-self:center;color:var(--tinta)}
+.planta{max-width:480px;justify-self:center;color:var(--marca)}
 .planta .traco>*{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
 .planta .cota{fill:none;stroke:currentColor;stroke-width:2}
 .planta .nivel{fill:none;stroke:currentColor;stroke-width:4;stroke-dasharray:12 9}
