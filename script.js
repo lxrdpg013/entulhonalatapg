@@ -6,8 +6,12 @@ $('nav').onclick=fecha;
 const agora=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
 const on=agora.weekday!=='Sun'&&+agora.hour>=8&&+agora.hour<18;
 $('status').classList.toggle('on',on);$('status').lastElementChild.textContent=on?'Dentro do horário de atendimento':'Fora do horário: seg. a sáb., 8h às 18h';
-/* cada linha do CTA ocupa a largura toda */
-function ajusta(){document.querySelectorAll('.cta h2 span').forEach(s=>{s.style.fontSize='100px';s.style.fontSize=(100*s.parentNode.clientWidth/s.getBoundingClientRect().width*.995)+'px'})}
+/* a segunda linha do CTA ocupa a largura toda */
+const linhaCTA=document.querySelector('.cta h2 span:last-child');
+function ajusta(){
+ linhaCTA.style.fontSize='100px';
+ linhaCTA.style.fontSize=(100*linhaCTA.parentNode.clientWidth/linhaCTA.getBoundingClientRect().width*.995)+'px';
+}
 ajusta();addEventListener('resize',ajusta);if(document.fonts)document.fonts.ready.then(ajusta);
 
 /* abas do tipo de serviço */
