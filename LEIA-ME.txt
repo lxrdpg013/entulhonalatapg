@@ -1,0 +1,9 @@
+Site Entulho na Lata PG
+
+Para publicar: envie a pasta inteira para a hospedagem (no Netlify, arraste a pasta para Deploys).
+A página inicial é index.html.
+
+ANTES DE PUBLICAR:
+1. A fonte Toony Sans incluída é a versão DEMO, só para uso pessoal. Compre a licença em
+   mansgreback.com/fonts/toony e substitua fonts/toony-sans-DEMO.otf.
+2. Confirme com a cliente a autorização da foto do casal e os textos do serviço express.
